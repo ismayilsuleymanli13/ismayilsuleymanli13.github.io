@@ -540,6 +540,50 @@ h2 {
   font-size: 0.78rem;
 }
 
+.education-list,
+.activity-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.education-list {
+  display: grid;
+  gap: 14px;
+}
+
+.education-list li {
+  display: grid;
+  gap: 4px;
+  padding-left: 12px;
+  border-left: 2px solid #9cc9aa;
+}
+
+.education-list span {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.education-list strong {
+  font-family: var(--font-display);
+  font-size: 0.88rem;
+}
+
+.activity-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.activity-list li {
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: #f7f8f5;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
 .project-grid {
   align-items: stretch;
 }
@@ -644,32 +688,37 @@ h2 {
   margin-bottom: 12px;
 }
 
+.project-facts {
+  display: grid;
+  gap: 13px;
+  margin: 0;
+}
+
+.project-facts div {
+  padding-top: 11px;
+  border-top: 1px solid var(--line);
+}
+
+.project-facts dt {
+  margin-bottom: 4px;
+  color: var(--accent-strong);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.project-facts dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.86rem;
+  line-height: 1.65;
+}
+
 .project-card h2 {
   margin-bottom: 12px;
   font-size: 1.16rem;
   line-height: 1.4;
-}
-
-.project-card-content > p:not(.project-number) {
-  margin-bottom: 18px;
-  color: var(--muted);
-  font-size: 0.9rem;
-  line-height: 1.7;
-}
-
-.project-card-content .project-tools {
-  margin: 0;
-  padding-top: 15px;
-  border-top: 1px solid var(--line);
-  font-size: 0.78rem;
-}
-
-.project-tools strong {
-  display: inline-block;
-  margin-bottom: 5px;
-  color: var(--ink);
-  font-size: 0.72rem;
-  letter-spacing: 0.04em;
 }
 
 .site-footer {
