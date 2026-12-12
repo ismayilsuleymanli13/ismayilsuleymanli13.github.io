@@ -7,6 +7,7 @@
   <title>About | Ismayil Suleymanli</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/main.js" defer></script>
+  <script src="js/about-quiz.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -83,6 +84,57 @@
         <p>Chess and mathematics.</p>
       </section>
     </div>
+
+    <section class="about-quiz" aria-labelledby="about-quiz-title">
+      <div class="about-quiz-card">
+        <div class="about-quiz-start" data-about-quiz-start>
+          <p class="about-quiz-eyebrow">Personal quiz</p>
+          <h2 id="about-quiz-title">How Well Do You Know Ismayil?</h2>
+          <p class="about-quiz-introduction">Test what you know about Ismayil's interests, education and studies.</p>
+          <button class="about-quiz-button about-quiz-button-primary" type="button" data-about-quiz-start-button>
+            Start Quiz
+          </button>
+        </div>
+
+        <div class="about-quiz-game" data-about-quiz-game hidden>
+          <div class="about-quiz-status">
+            <p class="about-quiz-progress-text" data-about-quiz-progress-text>Question 1 of 3</p>
+            <p class="about-quiz-score" data-about-quiz-score>Score: 0</p>
+          </div>
+          <div
+            class="about-quiz-progress"
+            role="progressbar"
+            aria-label="Quiz progress"
+            aria-valuemin="1"
+            aria-valuemax="3"
+            aria-valuenow="1"
+            data-about-quiz-progress
+          >
+            <span data-about-quiz-progress-bar></span>
+          </div>
+          <h2 class="about-quiz-question" data-about-quiz-question tabindex="-1"></h2>
+          <div class="about-quiz-options" data-about-quiz-options></div>
+          <div class="about-quiz-feedback" data-about-quiz-feedback aria-live="polite" hidden>
+            <p class="about-quiz-feedback-title" data-about-quiz-feedback-title></p>
+            <p class="about-quiz-feedback-explanation" data-about-quiz-feedback-explanation></p>
+          </div>
+          <button class="about-quiz-button about-quiz-button-primary about-quiz-next" type="button" data-about-quiz-next hidden>
+            Next Question
+          </button>
+        </div>
+
+        <div class="about-quiz-results" data-about-quiz-results hidden>
+          <p class="about-quiz-eyebrow">Quiz complete</p>
+          <h2 id="about-quiz-results-title">Your score</h2>
+          <p class="about-quiz-final-score" data-about-quiz-final-score></p>
+          <p class="about-quiz-result-message" data-about-quiz-result-message></p>
+          <button class="about-quiz-button about-quiz-button-primary" type="button" data-about-quiz-replay>
+            Play Again
+          </button>
+        </div>
+      </div>
+      <p class="about-quiz-announcement" aria-live="polite" aria-atomic="true" data-about-quiz-announcement></p>
+    </section>
   </main>
 
   <footer class="site-footer">
