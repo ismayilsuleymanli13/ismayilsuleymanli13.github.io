@@ -15,8 +15,8 @@
     {
       question: "What is Ismayil's major?",
       answers: ["Computer Science", "Business", "Mathematics", "Engineering"],
-      correctAnswer: 0,
-      explanation: "Ismayil studies Computer Science."
+      correctAnswer: 2,
+      explanation: "Ismayil studies Mathematics."
     }
   ];
 
